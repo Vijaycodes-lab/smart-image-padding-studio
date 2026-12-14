@@ -9,9 +9,10 @@ class Settings(BaseSettings):
     app_name: str = "Smart Image Padding Studio API"
     app_version: str = "2.0.0"
     cors_origins: list[str] = [
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ]
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://smart-image-padding-studio.vercel.app",
+]
     max_upload_size_mb: int = 20
     max_image_dimension: int = 8192
 
